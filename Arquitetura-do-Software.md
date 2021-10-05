@@ -1,0 +1,4 @@
+## Visão Geral
+O projeto será desenvolvido utilizando o padrão arquitetural de Camadas, no qual cada camada oferece um conjunto de serviços. A camada de Apresentação (View) será responsável pela lógica da interface do usuário, ou seja, o código responsável pela apresentação e controle das telas de navegação. A camada de Negócio (Business) se refere à implementação das regras de negócio/requisitos do sistema. Por fim, a camada de Dados (Data) será responsável por armazenar e recuperar os dados quando solicitado.
+
+<img src="https://github.com/ES2-UFPI/InfecTracker/blob/main/wiki_images/camadas.png" width="350"/>
