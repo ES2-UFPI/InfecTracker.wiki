@@ -18,7 +18,7 @@ Comunicação com o usuário: serão os módulos de interface gráfica mobile pa
 Comunicação com a API: serão módulos responsáveis pela comunicação com a camada de API da aplicação, ela recebe dados coletados pelos módulos de comunicação com o usuário e também repassa respostas da API a eles.
 
 ## Camada da API
-A camada da API ficará dividida em 3 grupos de módulos diferentes, responsáveis pela comunicação com a camada de apresentação, responsável pela comunicação com o banco de dados, e responsável por todas as operações de negócio. A API ficará hospedade em um servidor remoto.
+A camada da API ficará dividida em 3 grupos de módulos diferentes, responsáveis pela comunicação com a camada de apresentação, responsável pela comunicação com o banco de dados, e responsável por todas as operações de negócio. A API ficará hospedada em um servidor remoto.
 
 requisição/resposta: Módulos que se encarregarão de receber requisições vindas da camada de apresentação e as repassa para os outros módulos desta camada ou repassa respostas destes módulos para a camada de apresentação.
 
