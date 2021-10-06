@@ -15,17 +15,17 @@ A camada de apresentação terá módulos de comunicação com o usuário, e mó
 Comunicação com o usuário: serão os módulos de interface gráfica mobile para interação do usuário com a aplicação, ela apresenta, recebe inputs do usuário e devolve resultado para o usuário.
 Comunicação com a API: serão módulos responsáveis pela comunicação com a camada de API da aplicação, ela recebe dados coletados pelos módulos de comunicação com o usuário e também repassa respostas da API a eles.
 
-##Camada da API
+## Camada da API
 A camada da API ficará dividida em 3 grupos de módulos diferentes, responsáveis pela comunicação com a camada de apresentação, responsável pela comunicação com o banco de dados, e responsável por todas as operações de negócio. A API ficará hospedade em um servidor remoto.
 requisição/resposta: Módulos que se encarregarão de receber requisições vindas da camada de apresentação e as repassa para os outros módulos desta camada ou repassa respostas destes módulos para a camada de apresentação.
 Processamento: Módulos que farão processamento de quaisquer dados antes de envia-los para a camada de apresentação ou camada de database.
 Acesso aos dados: Serão os módulos correspondentes a comunicação com a camada de database. Eles realizarão leitura e escrita com o banco. 
 
-##Camada de database
+## Camada de database
 O banco de dados da aplicação será o banco opensource mariadb. O banco será hospedado em um servidor remoto
 
 
-#Diagrama de implantação
+# Diagrama de implantação
 
 <img src="https://github.com/ES2-UFPI/InfecTracker/blob/main/wiki_images/Diagrama%20de%20Implanta%C3%A7%C3%A3o.png" width="1050"/>
 
