@@ -41,7 +41,7 @@
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>29</td>
+<td></td>
 </tr>
 <tr>
 <td>Duração</td>
