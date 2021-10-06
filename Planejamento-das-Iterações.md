@@ -89,7 +89,7 @@
 |            Item do PB            |                              Atividade                             | Responsável | Pontos | Finalizada |
 |:--------------------------------:|:------------------------------------------------------------------:|:-----------:|:------:|:----------:|
 | PB9 - Modelar banco de dados     | Modelar o database                                                 |             |        |     Não    |
-| PB9 - Modelar  banco de dados    | Criar módulos de escrita no banco de dados                         |             |        |     Não    |
-| PB9 - Modelar  banco de dados    | Criar módulo de leitura do banco de dados                          |             |        |     Não    |
+| PB9 - Modelar o banco de dados   | Criar módulos de escrita no banco de dados                         |             |        |     Não    |
+| PB9 - Modelar o banco de dados   | Criar módulo de leitura do banco de dados                          |             |        |     Não    |
 | PB1 - Autenticação no aplicativo | Criar protótipo da tela de autenticação do usuário                 |             |        |     Não    |
 | PB7 - Localização de fotos       | Implementar algoritmo que pegue a localização das fotos do usuário |             |        |     Não    |
