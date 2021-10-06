@@ -86,98 +86,10 @@
 
 ***
 
-<table border="1" cellspacing="0" cellpadding="0">
-<tbody>
-<tr>
-<td valign="top" width="109">
-<p>Casos de Uso</p>
-</td>
-<td valign="top" width="119">
-<p>Atividade</p>
-</td>
-<td valign="top" width="124">
-<p>Respons&aacute;vel</p>
-</td>
-<td valign="top" width="114">
-<p>Pontos</p>
-</td>
-<td valign="top" width="100">
-<p>Finalizada</p>
-</td>
-</tr>
-<tr>
-<td rowspan="5" valign="top" width="109">
-<p>Geração de Relatório</p>
-</td>
-<td valign="top" width="119">
-<p>Obter hist&oacute;rico de localiza&ccedil;&atilde;o do usu&aacute;rio</p>
-</td>
-<td valign="top" width="124">
-<p>&nbsp;</p>
-</td>
-<td valign="top" width="114">
-<p>10</p>
-</td>
-<td valign="top" width="100">
-<p>N&atilde;o</p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="119">
-<p>Gera&ccedil;&atilde;o de Relat&oacute;rio</p>
-</td>
-<td valign="top" width="124">
-<p>&nbsp;</p>
-</td>
-<td valign="top" width="114">
-<p>8</p>
-</td>
-<td valign="top" width="100">
-<p>N&atilde;o</p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="119">
-<p>Inserir as localiza&ccedil;&otilde;es de infectados no banco de dados</p>
-</td>
-<td valign="top" width="124">
-<p>&nbsp;Alison Luiz</p>
-</td>
-<td valign="top" width="114">
-<p>3</p>
-</td>
-<td valign="top" width="100">
-<p>N&atilde;o</p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="119">
-<p>Modelar Banco de Dados</p>
-</td>
-<td valign="top" width="124">
-<p>&nbsp;Alison Luiz</p>
-</td>
-<td valign="top" width="114">
-<p>2</p>
-</td>
-<td valign="top" width="100">
-<p>N&atilde;o</p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="119">
-<p>Implementa&ccedil;&atilde;o de algoritmo de<br /> proximidade</p>
-</td>
-<td valign="top" width="124">
-<p>&nbsp;</p>
-</td>
-<td valign="top" width="114">
-<p>6</p>
-</td>
-<td valign="top" width="100">
-<p>N&atilde;o</p>
-</td>
-</tr>
-</tbody>
-</table>
-				
+|            Item do PB            |                              Atividade                             | Responsável | Pontos | Finalizada |
+|:--------------------------------:|:------------------------------------------------------------------:|:-----------:|:------:|:----------:|
+| PB9 - Modelar banco de dados     | Modelar o database                                                 |             |        |     Não    |
+| PB9 - Modelar  banco de dados    | Criar módulos de escrita no banco de dados                         |             |        |     Não    |
+| PB9 - Modelar  banco de dados    | Criar módulo de leitura do banco de dados                          |             |        |     Não    |
+| PB1 - Autenticação no aplicativo | Criar protótipo da tela de autenticação do usuário                 |             |        |     Não    |
+| PB7 - Localização de fotos       | Implementar algoritmo que pegue a localização das fotos do usuário |             |        |     Não    |
