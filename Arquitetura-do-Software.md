@@ -26,6 +26,7 @@ O banco de dados da aplicação será o banco opensource mariadb. O banco será 
 
 
 #Diagrama de implantação
+
 <img src="https://github.com/ES2-UFPI/InfecTracker/blob/main/wiki_images/Diagrama%20de%20Implanta%C3%A7%C3%A3o.png" width="350"/>
 
 
