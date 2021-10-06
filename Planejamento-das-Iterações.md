@@ -94,7 +94,7 @@
 </tr>
 <tr>
 <td rowspan="5" valign="top" width="109">
-<p>Geração de Relatório</p>
+<p>UC5</p>
 </td>
 <td valign="top" width="119">
 <p>Obter hist&oacute;rico de localiza&ccedil;&atilde;o do usu&aacute;rio</p>
@@ -128,7 +128,7 @@
 <p>Inserir as localiza&ccedil;&otilde;es de infectados no banco de dados</p>
 </td>
 <td valign="top" width="124">
-<p>&nbsp;</p>
+<p>&nbsp;Alison Luiz</p>
 </td>
 <td valign="top" width="114">
 <p>3</p>
@@ -142,7 +142,7 @@
 <p>Modelar Banco de Dados</p>
 </td>
 <td valign="top" width="124">
-<p>&nbsp;</p>
+<p>&nbsp;Alison Luiz</p>
 </td>
 <td valign="top" width="114">
 <p>2</p>
@@ -167,6 +167,4 @@
 </tr>
 </tbody>
 </table>
-
-				
 				
