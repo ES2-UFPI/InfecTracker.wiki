@@ -1,7 +1,7 @@
 # Visão Geral
 A arquitetura escolhida para a aplicação será uma arquitetura de camadas, por tornar mais simples a implementação e testes dos componentes, também não há uma preocupação com a realização de múltiplos delploys da aplicação, ou com a performance da aplicação (pela natureza do projeto), que são dois pontos fracos da arquitetura em camadas. Foram escolhidas 3 camadas fechadas para a arquitetura, fundindo as camadas de negócio e a de persistência, com a camada de apresentação sendo a mais externa e a camada de database a mais interna.
 
-<img src="https://github.com/ES2-UFPI/InfecTracker/blob/main/wiki_images/Diagrama%20camadas.png" width="350"/>
+<img src="https://github.com/ES2-UFPI/InfecTracker/blob/main/wiki_images/Diagrama%20camadas.png" width="650"/>
 
 A camada de apresentação será a de interação do usuário com a aplicação, com ela, ele poderá executar as operações de consulta e notificação de contágio.
 
