@@ -29,5 +29,6 @@ O banco de dados da aplicação será o banco opensource mariadb. O banco será 
 
 <img src="https://github.com/ES2-UFPI/InfecTracker/blob/main/wiki_images/Diagrama%20de%20Implanta%C3%A7%C3%A3o.png" width="1050"/>
 
-
+# Definição tecnológica
+Por rodar em smartphones, a tecnologia usada para interação com usuário será ReactJS, para a comunicação com o servidor e compor a API, será usada NodeJS, e o Banco de Dados a ser usado será MariaDB, uma fork opensource do banco mais conhecido MySQL.
 
