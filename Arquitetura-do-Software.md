@@ -10,7 +10,7 @@ A camada da API será responsável pela comunicação da camada de apresentaçã
 A camada de database armazenará as localizações e as informações das contas de todos os usuários.
 
 # Detalhamento dos módulos
-##Camada de apresentação
+## Camada de apresentação
 A camada de apresentação terá módulos de comunicação com o usuário, e módulos de comunicação com a API.
 
 Comunicação com o usuário: serão os módulos de interface gráfica mobile para interação do usuário com a aplicação, ela apresenta, recebe inputs do usuário e devolve resultado para o usuário.
