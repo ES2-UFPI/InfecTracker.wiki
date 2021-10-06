@@ -27,7 +27,7 @@ Processamento: Módulos que farão processamento de quaisquer dados antes de env
 Acesso aos dados: Serão os módulos correspondentes a comunicação com a camada de database. Eles realizarão leitura e escrita com o banco. 
 
 ## Camada de database
-O banco de dados da aplicação será o banco opensource mariadb. O banco será hospedado em um servidor remoto
+O banco de dados da aplicação será o banco opensource mariadb. O banco será hospedado em um servidor remoto.
 
 
 # Diagrama de implantação
