@@ -1,7 +1,19 @@
 ### Histórico de revisões deste documento
 
 ***
-
+<table>
+<thead>
+<tr><th>Data</th><th>Vers&atilde;o</th><th>Descri&ccedil;&atilde;o</th><th>Ator</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>04/10/2021</td>
+<td>0.1</td>
+<td>Planejamento do 1º sprint</td>
+<td>Alison Luiz</td>
+</tr>
+</tbody>
+</table>
 ### 1ª Iteração
 
 ***
