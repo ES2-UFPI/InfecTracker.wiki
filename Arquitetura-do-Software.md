@@ -5,7 +5,7 @@ A arquitetura escolhida para a aplicação será uma arquitetura de camadas, por
 
 A camada de apresentação será a de interação do usuário com a aplicação, com ela, ele poderá executar as operações de consulta e notificação de contágio.
 
-A camada da API será responsável pela comunicação da camada de apresentação e do banco de dados e pelo processamento de qualquer informação. Também será por ela que, dado consentimento do usuário através da camada de apresentação, serão coletadas as localizações de todas as fotos dos usuários nos últimos 15 dias.
+A camada da API será responsável pela comunicação da camada de apresentação e do banco de dados e pelo processamento de qualquer informação. Também será por ela que, dado consentimento do usuário através da camada de apresentação, serão coletadas as localizações de todas as fotos dos usuários nos últimos 7 dias.
 
 A camada de database armazenará as localizações e as informações das contas de todos os usuários.
 
