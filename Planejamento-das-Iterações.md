@@ -94,7 +94,7 @@
 </tr>
 <tr>
 <td rowspan="5" valign="top" width="109">
-<p>UC5</p>
+<p>Geração de Relatório</p>
 </td>
 <td valign="top" width="119">
 <p>Obter hist&oacute;rico de localiza&ccedil;&atilde;o do usu&aacute;rio</p>
@@ -153,7 +153,7 @@
 </tr>
 <tr>
 <td valign="top" width="119">
-<p>Implementa&ccedil;&atilde;o de algoritmo de<br /> de proximidade</p>
+<p>Implementa&ccedil;&atilde;o de algoritmo de<br /> proximidade</p>
 </td>
 <td valign="top" width="124">
 <p>&nbsp;</p>
