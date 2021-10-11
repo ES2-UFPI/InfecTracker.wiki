@@ -91,5 +91,5 @@
 | PB9 - Modelar Banco de Dados     | Modelar o banco de dados                                           |   [#2](https://github.com/ES2-UFPI/InfecTracker/issues/2)      |   4    | 
 | PB9 - Modelar Banco de Dados   | Criar módulos de escrita no banco de dados                         |   [#5](https://github.com/ES2-UFPI/InfecTracker/issues/5)      |   2    | 
 | PB9 - Modelar Banco de Dados   | Criar módulo de leitura do banco de dados                          |   [#4](https://github.com/ES2-UFPI/InfecTracker/issues/4)      |   2    |    
-| PB8 - Protótipos de tela do aplicativo | Fazer protótipo da tela de autenticação do usuário                 |   [#1](https://github.com/ES2-UFPI/InfecTracker/issues/1)      |   3    | 
-| PB7 - Localização de fotos       | Implementar algoritmo que obtenha as localizações das fotos do usuário |   [#3](https://github.com/ES2-UFPI/InfecTracker/issues/3)      |   5    |
+| PB8 - Protótipos de tela do aplicativo | Fazer protótipo da tela de autenticação do usuário         |   [#1](https://github.com/ES2-UFPI/InfecTracker/issues/1)      |   3    | 
+| PB3 - Notificação de Infecção  | Implementar a classe que representa a Notificação de uma infecção  |   [#3](https://github.com/ES2-UFPI/InfecTracker/issues/3)      |   5    |
