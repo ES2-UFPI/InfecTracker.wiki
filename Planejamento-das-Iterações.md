@@ -87,9 +87,9 @@
 ***
 
 | Item do PB                       | Atividade                                                          |  Issue  | Responsável | Pontos | Finalizada |
-|----------------------------------|--------------------------------------------------------------------|---------|-------------|--------|------------|
-| PB9 - Modelar banco de dados     | Modelar o database                                                 |         |             |        | Não        |
-| PB9 - Modelar o banco de dados   | Criar módulos de escrita no banco de dados                         |         |             |        | Não        |
-| PB9 - Modelar o banco de dados   | Criar módulo de leitura do banco de dados                          |         |             |        | Não        |
-| PB1 - Autenticação no aplicativo | Criar protótipo da tela de autenticação do usuário                 |         |             |        | Não        |
-| PB7 - Localização de fotos       | Implementar algoritmo que pegue as localizações das fotos do usuário |         |             |        | Não        |
+|----------------------------------|--------------------------------------------------------------------|---------|-------------|--------|--------------------|
+| PB9 - Modelar Banco de Dados     | Modelar o banco de dados                                           |   [#2](https://github.com/ES2-UFPI/InfecTracker/issues/2)      |             |   4    | Não        |
+| PB9 - Modelar Banco de Dados   | Criar módulos de escrita no banco de dados                         |   [#5](https://github.com/ES2-UFPI/InfecTracker/issues/5)      |             |   2    | Não        |
+| PB9 - Modelar Banco de Dados   | Criar módulo de leitura do banco de dados                          |   [#4](https://github.com/ES2-UFPI/InfecTracker/issues/4)      |             |   2     | Não        |
+| PB8 - Protótipos de tela do aplicativo | Fazer protótipo da tela de autenticação do usuário                 |   [#1](https://github.com/ES2-UFPI/InfecTracker/issues/1)      |             |   3     | Não        |
+| PB7 - Localização de fotos       | Implementar algoritmo que obtenha as localizações das fotos do usuário |   [#3](https://github.com/ES2-UFPI/InfecTracker/issues/3)      |             |    5    | Não        |
