@@ -71,8 +71,6 @@
 <td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
 </tr>
 <tr>
-<td>Desenvolvedor e Avaliador</td>
-<td><a href="https://github.com/mtsrib">Mateus Ribeiro</a></td>
 </tr>
 <tr>
 <td>Desenvolvedor e Avaliador</td>
