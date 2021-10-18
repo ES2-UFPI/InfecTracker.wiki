@@ -41,7 +41,7 @@
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>16</td>
+<td>20</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -223,6 +223,77 @@
         <tr>
             <td valign="top">
                 <p>
+                    PB9 – Modelar Banco de bados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar conexão básica com o banco de dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/6">
+                        #6
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    2
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/tiarmade">Gabriel Souza</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Sim
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB9 – Modelar Banco de bados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    métodos de busca e inserção de notificação de infecção
+                    adicionados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a
+                        href="https://github.com/ES2-UFPI/InfecTracker/issues/12"
+                    >
+                        #12
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    2
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/louzeiroalison">Alison Luiz</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Sim
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
                     PB8 - Protótipos de tela do aplicativo
                 </p>
             </td>
@@ -288,7 +359,6 @@
         </tr>
     </tbody>
 </table>
-
 ### Avaliação de Desempenho
 ***
 <table border="1" cellspacing="0" cellpadding="0">
