@@ -349,6 +349,13 @@
 
 ### Sprint Review
 ***
+Planejado
+* Modelar Banco de Dados
+* Protótipos de tela do aplicativo
+* Notificação de infecção
+
+Implementado
+* Modelar Banco de Dados de forma incompleta
 
 
 
