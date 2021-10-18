@@ -84,10 +84,271 @@
 
 ***
 
-| Item do PB                       | Atividade                                                          |  Issue  | Pontos |
-|----------------------------------|--------------------------------------------------------------------|---------|--------|
-| PB9 - Modelar Banco de Dados     | Modelar o banco de dados                                           |   [#2](https://github.com/ES2-UFPI/InfecTracker/issues/2)      |   4    | 
-| PB9 - Modelar Banco de Dados   | Criar módulos de escrita no banco de dados                         |   [#5](https://github.com/ES2-UFPI/InfecTracker/issues/5)      |   2    | 
-| PB9 - Modelar Banco de Dados   | Criar módulo de leitura do banco de dados                          |   [#4](https://github.com/ES2-UFPI/InfecTracker/issues/4)      |   2    |    
-| PB8 - Protótipos de tela do aplicativo | Fazer protótipo da tela de autenticação do usuário         |   [#1](https://github.com/ES2-UFPI/InfecTracker/issues/1)      |   3    | 
-| PB3 - Notificação de Infecção  | Implementar a classe que representa a Notificação de uma infecção  |   [#3](https://github.com/ES2-UFPI/InfecTracker/issues/3)      |   5    |
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Item do PB</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Atividade</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Issue</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Pontos</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Responsável</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Finalizado</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB9 - Modelar Banco de Dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Modelar o banco de dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/2">
+                        #2
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    4
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/louzeiroalison">Alison Luiz</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Sim
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB9 - Modelar Banco de Dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar módulos de escrita no banco de dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/5">
+                        #5
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    2
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/tiarmade">Gabriel Souza</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Sim
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB9 - Modelar Banco de Dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar módulo de leitura do banco de dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/4">
+                        #4
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    2
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/tiarmade">Gabriel Souza</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Sim
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB8 - Protótipos de tela do aplicativo
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Fazer protótipo da tela de autenticação do usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/1">
+                        #1
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    3
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/louzeiroalison">Alison Luiz</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB3 - Notificação de Infecção
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Implementar a classe que representa a Notificação de uma
+                    infecção
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/3">
+                        #3
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+### Avaliação de Desempenho
+***
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Membro</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Desempenho</strong>
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p align="center">
+                    <strong>Avaliação</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/louzeiroalison">Alison Luiz</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Executou com alguns problemas suas atividades.
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/tiarmade">Gabriel Souza</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Executou com êxito suas atividades.
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+### Sprint Review
+***
+
+
+
