@@ -325,38 +325,6 @@
                 </p>
             </td>
         </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    PB3 - Notificação de Infecção
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Implementar a classe que representa a Notificação de uma
-                    infecção
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/3">
-                        #3
-                    </a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    5
-                </p>
-            </td>
-            <td valign="top">
-            </td>
-            <td valign="top">
-                <p>
-                    Não
-                </p>
-            </td>
-        </tr>
     </tbody>
 </table>
 ### Avaliação de Desempenho
