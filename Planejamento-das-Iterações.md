@@ -11,6 +11,20 @@
 <td>0.1</td>
 <td>Planejamento do 1º sprint</td>
 <td>Alison Luiz</td>
+
+</tr>
+<tr>
+<td>20/10/2021</td>
+<td>0.2</td>
+<td>Adição do Sprint Review</td>
+<td>Alison Luiz</td>
+
+</tr>
+<tr>
+<td>25/10/2021</td>
+<td>0.3</td>
+<td>Adição do Sprint Retrospective</td>
+<td>Alison Luiz</td>
 </tr>
 </tbody>
 </table>
@@ -395,5 +409,13 @@ Planejado
 Implementado
 * Modelar Banco de Dados de forma incompleta
 
+### Sprint Retrospective
+***
+Problemas:
+* Pouco domínio sobre as tecnologias a serem empregadas no projeto.
+* Estudar as tecnologias durante o andamento do sprint atrasou o desenvolvimento do projeto.
+
+Ações:
+* Estudar as tecnologias a serem empregadas de antemão.
 
 
