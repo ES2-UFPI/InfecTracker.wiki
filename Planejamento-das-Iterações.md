@@ -486,3 +486,200 @@ Ações:
 </table>
 
 ### História Planejada Do Sprint
+
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Item do PB</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Atividade</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Issue</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Pontos</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Responsável</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Finalizado</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB3 - Notificação de uma infecção
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar tela onde o usuário possa alertar sua infecção
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a>-</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB5 - Geração de relatório
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Coletar todas as infomações necessárias para produzir o relatório
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB5 - Geração de relatório
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Gerar um relatório em PDF
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB10 - Obter histórico de localização do usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Coletar as localizações dos usuários a partir de suas fotos
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB10 - Obter histórico de localização do usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Gravar essas localizações no banco de dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                   -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
