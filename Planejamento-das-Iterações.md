@@ -539,7 +539,7 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    5
+                    30
                 </p>
             </td>
             <td valign="top">
@@ -571,7 +571,7 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    2
+                    14
                 </p>
             </td>
             <td valign="top">
@@ -603,7 +603,7 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    5
+                    20
                 </p>
             </td>
             <td valign="top">
@@ -635,7 +635,7 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    4
+                    20
                 </p>
             </td>
             <td valign="top">
@@ -667,7 +667,7 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    4
+                    8
                 </p>
             </td>
             <td valign="top">
