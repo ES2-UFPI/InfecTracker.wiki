@@ -418,4 +418,71 @@ Problemas:
 Ações:
 * Estudar as tecnologias a serem empregadas de antemão.
 
+***
 
+### 2ª Iteração
+
+***
+
+### Informações do Sprint
+
+***
+
+<table role="table">
+<thead>
+<tr>
+<th>Descrição</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data de início</td>
+<td>27/10/2021</td>
+</tr>
+<tr>
+<td>Data de término</td>
+<td>08/11/2021</td>
+</tr>
+<tr>
+<td>Total de pontos</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>13 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href="https://github.com/tiarmade">Gabriel Sousa</a></td>
+</tr>
+</tbody>
+</table>
+
+### Papéis
+
+***
+
+<table role="table">
+<thead>
+<tr>
+<th>Papel</th>
+<th>Nome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/tiarmade">Gabriel Souza</a></td>
+</tr>
+
+</tbody>
+</table>
+
+### História Planejada Do Sprint
