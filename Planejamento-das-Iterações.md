@@ -534,17 +534,17 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    -
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/14">#14</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    5
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a>-</a>
+                    Gabriel Sousa
                 </p>
             </td>
             <td valign="top">
@@ -561,22 +561,22 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    Coletar todas as infomações necessárias para produzir o relatório
+                    Coletar as infomações necessárias para produzir o relatório
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/15">#15</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    2
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Gabriel Sousa
                 </p>
             </td>
             <td valign="top">
@@ -598,17 +598,17 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    -
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/16">#16</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    5
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Alison
                 </p>
             </td>
             <td valign="top">
@@ -630,17 +630,17 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    -
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/17">#17</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    4
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Alison
                 </p>
             </td>
             <td valign="top">
@@ -657,22 +657,22 @@ Ações:
             </td>
             <td valign="top">
                 <p>
-                    Gravar essas localizações no banco de dados
+                    Gravar as localizações no banco de dados
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/18">#18</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    4
                 </p>
             </td>
             <td valign="top">
                 <p>
-                   -
+                   Gabriel Sousa
                 </p>
             </td>
             <td valign="top">
