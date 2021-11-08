@@ -754,11 +754,11 @@ Planejado:
 
 * Criar tela onde o usuário possa alertar sua infecção.
 * Coletar as informações necessárias para produzir o relatório.
-* Gerar um relatório em PDF com as notificações feitas nos últimos
+* Gerar um relatório em PDF com as localidades em comum visitadas pelo usuário e pessoas que fizeram notificação de uma infecção.
 * Coletar as localizações dos usuários a partir de suas fotos.
 * Gravar as localizações no banco de dados.
-* Incluir integração contínua no projeto
-* Implementar testes para as funcionalidades implementadas
+* Incluir integração contínua no projeto.
+* Implementar testes para as funcionalidades implementadas.
 
 Implementado:
 
