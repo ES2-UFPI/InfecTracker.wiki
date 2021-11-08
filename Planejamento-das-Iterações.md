@@ -785,5 +785,8 @@ Implementado:
 ### Sprint Retrospective
 ***
 Problemas:
-
+* Algumas issues são muito dependentes da finalização de outras issues.
+* A integração contínua só funciona no branch main.
 Ações:
+* Priorizar as issues mais importantes para reduzir a dependência entre elas durante o desenvolvimento.
+* Configurar a integração contínua de forma que ela também funcione para o branch dev.
