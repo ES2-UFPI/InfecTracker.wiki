@@ -1,3 +1,8 @@
+### Atalhos:
+***
+[1ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações#1ª-iteração)
+
+[2ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações#2ª-iteração)
 ### Histórico de revisões deste documento
 
 ***
