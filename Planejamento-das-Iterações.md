@@ -446,7 +446,7 @@ Ações:
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>20</td>
+<td>92</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -683,3 +683,102 @@ Ações:
         </tr>
     </tbody>
 </table>
+
+### Avaliação de Desempenho
+***
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Membro</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Desempenho</strong>
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p align="center">
+                    <strong>Avaliação</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/louzeiroalison">Alison Luiz</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Executou algumas de suas atividades.
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/tiarmade">Gabriel Souza</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -------------------
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    --------------------
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+### Sprint Review
+***
+
+Planejado:
+
+* Criar tela onde o usuário possa alertar sua infecção.
+* Coletar as informações necessárias para produzir o relatório.
+* Gerar um relatório em PDF com as notificações feitas nos últimos
+* Coletar as localizações dos usuários a partir de suas fotos.
+* Gravar as localizações no banco de dados.
+* Incluir integração contínua no projeto
+* Implementar testes para as funcionalidades implementadas
+
+Implementado:
+
+* Incluir integração contínua no projeto
+* Testes para busca e inserção de notificações da seguinte forma:
+<table role="table">
+<thead>
+<tr>
+<th>Issue</th>
+<th>Quem desenvolveu a issue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/ES2-UFPI/InfecTracker/issues/19">Criar testes de busca e inserção para notificações</td>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
+</tr>
+<tr>
+</tr>
+</tbody>
+</table>
+
+* Porém os métodos em si a serem testados não foram implementados
+### Sprint Retrospective
+***
+Problemas:
+
+Ações:
