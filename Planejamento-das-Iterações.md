@@ -4,7 +4,7 @@
 
 [2ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações#2ª-iteração)
 
-[3ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações/_edit#3ª-iteração)
+[3ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações#3ª-iteração)
 ### Histórico de revisões deste documento
 
 ***
