@@ -854,7 +854,7 @@ Ações:
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>40</td>
+<td>48</td>
 </tr>
 <tr>
 <td>Duração</td>
