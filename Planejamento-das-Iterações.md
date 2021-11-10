@@ -935,7 +935,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    5
+                    10
                 </p>
             </td>
             <td width="94" valign="top">
@@ -967,7 +967,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    12
+                    5
                 </p>
             </td>
             <td width="94" valign="top">
@@ -1001,7 +1001,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    5
+                    12
                 </p>
             </td>
             <td width="94" valign="top">
@@ -1034,7 +1034,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    8
+                    5
                 </p>
             </td>
             <td width="94" valign="top">
@@ -1067,7 +1067,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    10
+                    8
                 </p>
             </td>
             <td width="94" valign="top">
