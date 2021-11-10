@@ -3,6 +3,8 @@
 [1ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações#1ª-iteração)
 
 [2ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações#2ª-iteração)
+
+[3ª Iteração](https://github.com/ES2-UFPI/InfecTracker/wiki/Planejamento-das-Iterações/_edit#3ª-iteração)
 ### Histórico de revisões deste documento
 
 ***
@@ -32,6 +34,31 @@
 <td>Alison Luiz</td>
 </tr>
 </tbody>
+
+</tr>
+<tr>
+<td>27/10/2021</td>
+<td>0.4</td>
+<td>Planejamento do 2º Sprint</td>
+<td>Alison Luiz</td>
+
+</tr>
+</tr>
+<tr>
+<td>08/11/2021</td>
+<td>0.5</td>
+<td>Adição do Sprint Review</td>
+<td>Alison Luiz</td>
+
+</tr>
+</tr>
+<tr>
+<td>08/11/2021</td>
+<td>0.6</td>
+<td>Adição do Sprint Retrospective</td>
+<td>Alison Luiz</td>
+
+</tr>
 </table>
 
 ### 1ª Iteração
@@ -791,3 +818,266 @@ Problemas:
 Ações:
 * Priorizar as issues mais importantes para reduzir a dependência entre elas durante o desenvolvimento.
 * Configurar a integração contínua de forma que ela também funcione para o branch dev.
+
+***
+
+### 3ª Iteração
+
+***
+
+### Informações do Sprint
+
+***
+
+<table role="table">
+<thead>
+<tr>
+<th>Descrição</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data de início</td>
+<td>10/11/2021</td>
+</tr>
+<tr>
+<td>Data de término</td>
+<td>24/11/2021</td>
+</tr>
+<tr>
+<td>Total de pontos</td>
+<td>92</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>13 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz</a></td>
+</tr>
+</tbody>
+</table>
+
+### Papéis
+
+***
+
+<table role="table">
+<thead>
+<tr>
+<th>Papel</th>
+<th>Nome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/louzeiroalison">Alison Luiz </a></td>
+</tr>
+<tr>
+</tr>
+</tbody>
+</table>
+
+### História Planejada Do Sprint
+
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Item do PB</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Atividade</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Issue</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Pontos</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Responsável</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Finalizado</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB3 - Notificação de uma infecção
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar tela onde o usuário possa alertar sua infecção
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/14">#14</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    30
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Gabriel Sousa
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB5 - Geração de relatório
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Coletar as infomações necessárias para produzir o relatório
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/15">#15</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    14
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Gabriel Sousa
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB5 - Geração de relatório
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Gerar um relatório em PDF
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/16">#16</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    20
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Alison
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB10 - Obter histórico de localização do usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Coletar as localizações dos usuários a partir de suas fotos
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/17">#17</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    20
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Alison
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    PB10 - Obter histórico de localização do usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Gravar as localizações no banco de dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/18">#18</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    8
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                   Gabriel Sousa
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
