@@ -16,7 +16,7 @@
 <tr>
 <td>04/10/2021</td>
 <td>0.1</td>
-<td>Planejamento do 1º sprint</td>
+<td>Planejamento da 1ª Iteração</td>
 <td>Alison Luiz</td>
 
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td>27/10/2021</td>
 <td>0.4</td>
-<td>Planejamento do 2º Sprint</td>
+<td>Planejamento da 2ª Iteração</td>
 <td>Alison Luiz</td>
 
 </tr>
@@ -56,6 +56,13 @@
 <td>08/11/2021</td>
 <td>0.6</td>
 <td>Adição do Sprint Retrospective</td>
+<td>Alison Luiz</td>
+
+</tr>
+<tr>
+<td>08/11/2021</td>
+<td>0.7</td>
+<td>Planejamento da 3ª Iteração</td>
 <td>Alison Luiz</td>
 
 </tr>
