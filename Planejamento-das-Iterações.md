@@ -988,6 +988,38 @@ Ações:
                 </p>
             </td>
         </tr>
+<tr>
+            <td width="170" valign="top">
+                <p>
+                    PB3 -Notificação de Infecção
+                </p>
+            </td>
+            <td width="177" valign="top">
+                <p>
+                    Notificar o usuário sobre o possível contato com outra pessoa que informou uma determinada infecção.
+                </p>
+            </td>
+            <td width="16" valign="top">
+                <p>
+                   #
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    8
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    Alison Luiz
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
         <tr>
             <td width="170" valign="top">
                 <p>
