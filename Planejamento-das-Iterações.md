@@ -847,11 +847,11 @@ Ações:
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>92</td>
+<td>40</td>
 </tr>
 <tr>
 <td>Duração</td>
-<td>13 dias</td>
+<td>14 dias</td>
 </tr>
 <tr>
 <td>Líder</td>
@@ -883,195 +883,199 @@ Ações:
 
 ### História Planejada Do Sprint
 
-<table border="1" cellspacing="0" cellpadding="0">
+<table border="1" cellspacing="0" cellpadding="0" width="646">
     <tbody>
         <tr>
-            <td valign="top">
-                <p align="center">
-                    <strong>Item do PB</strong>
+            <td width="170" valign="top">
+                <p>
+                    Item do PB
                 </p>
             </td>
-            <td valign="top">
-                <p align="center">
-                    <strong>Atividade</strong>
+            <td width="177" valign="top">
+                <p>
+                    Atividade
                 </p>
             </td>
-            <td valign="top">
-                <p align="center">
-                    <strong>Issue</strong>
+            <td width="16" valign="top">
+                <p>
+                    Issue
                 </p>
             </td>
-            <td valign="top">
-                <p align="center">
-                    <strong>Pontos</strong>
+            <td width="94" valign="top">
+                <p>
+                    Pontos
                 </p>
             </td>
-            <td valign="top">
-                <p align="center">
-                    <strong>Responsável</strong>
+            <td width="94" valign="top">
+                <p>
+                    Responsável
                 </p>
             </td>
-            <td valign="top">
-                <p align="center">
-                    <strong>Finalizado</strong>
+            <td width="94" valign="top">
+                <p>
+                    Finalizado
                 </p>
             </td>
         </tr>
         <tr>
-            <td valign="top">
+            <td width="170" valign="top">
                 <p>
-                    PB3 - Notificação de uma infecção
+                    PB3 -Notificação de Infecção
                 </p>
             </td>
-            <td valign="top">
+            <td width="177" valign="top">
                 <p>
                     Criar tela onde o usuário possa alertar sua infecção
                 </p>
             </td>
-            <td valign="top">
+            <td width="16" valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/14">#14</a>
+                    #14
                 </p>
             </td>
-            <td valign="top">
+            <td width="94" valign="top">
                 <p>
-                    30
+                    5
                 </p>
             </td>
-            <td valign="top">
+            <td width="94" valign="top">
                 <p>
-                    Gabriel Sousa
+                    Alison Luiz
                 </p>
             </td>
-            <td valign="top">
-                <p>
-                    Não
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    PB5 - Geração de relatório
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Coletar as infomações necessárias para produzir o relatório
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/15">#15</a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    14
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Gabriel Sousa
-                </p>
-            </td>
-            <td valign="top">
+            <td width="94" valign="top">
                 <p>
                     Não
                 </p>
             </td>
         </tr>
         <tr>
-            <td valign="top">
+            <td width="170" valign="top">
                 <p>
-                    PB5 - Geração de relatório
+                    PB3 -Notificação de Infecção
                 </p>
             </td>
-            <td valign="top">
+            <td width="177" valign="top">
                 <p>
-                    Gerar um relatório em PDF
+                    Gravar as notificações de infecção no banco de dados
                 </p>
             </td>
-            <td valign="top">
+            <td width="16" valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/16">#16</a>
+                    #18
                 </p>
             </td>
-            <td valign="top">
+            <td width="94" valign="top">
                 <p>
-                    20
+                    12
                 </p>
             </td>
-            <td valign="top">
+            <td width="94" valign="top">
                 <p>
-                    Alison
+                    Alison Luiz
                 </p>
             </td>
-            <td valign="top">
-                <p>
-                    Não
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    PB10 - Obter histórico de localização do usuário
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Coletar as localizações dos usuários a partir de suas fotos
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/17">#17</a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    20
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Alison
-                </p>
-            </td>
-            <td valign="top">
+            <td width="94" valign="top">
                 <p>
                     Não
                 </p>
             </td>
         </tr>
         <tr>
-            <td valign="top">
+            <td width="170" valign="top">
                 <p>
-                    PB10 - Obter histórico de localização do usuário
+                    PB5 - Geração de Relatório
                 </p>
             </td>
-            <td valign="top">
+            <td width="177" valign="top">
                 <p>
-                    Gravar as localizações no banco de dados
+                    Criar tela onde o usuário possa visualizar as localidades
+                    em comum visitadas por ele e por pessoas que notificaram
+                    uma determinada infecção.
                 </p>
             </td>
-            <td valign="top">
+            <td width="16" valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/InfecTracker/issues/18">#18</a>
+                    #23
                 </p>
             </td>
-            <td valign="top">
+            <td width="94" valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    Alison Luiz
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="170" valign="top">
+                <p>
+                    PB5 – Geração de Relatório
+                </p>
+            </td>
+            <td width="177" valign="top">
+                <p>
+                    Coletar todas as informações necessárias para produzir o
+                    relatório
+                </p>
+            </td>
+            <td width="16" valign="top">
+                <p>
+                    #15
+                </p>
+            </td>
+            <td width="94" valign="top">
                 <p>
                     8
                 </p>
             </td>
-            <td valign="top">
+            <td width="94" valign="top">
                 <p>
-                   Gabriel Sousa
+                    Alison Luiz
                 </p>
             </td>
-            <td valign="top">
+            <td width="94" valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="170" valign="top">
+                <p>
+                    PB12 -Implementar algoritmo de proximidade
+                </p>
+            </td>
+            <td width="177" valign="top">
+                <p>
+                    Implementar algoritmo para determinar a proximidade da
+                    localização entre duas notificações.
+                </p>
+            </td>
+            <td width="16" valign="top">
+                <p>
+                    #22
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    10
+                </p>
+            </td>
+            <td width="94" valign="top">
+                <p>
+                    Alison Luiz
+                </p>
+            </td>
+            <td width="94" valign="top">
                 <p>
                     Não
                 </p>
@@ -1079,5 +1083,3 @@ Ações:
         </tr>
     </tbody>
 </table>
-
-
