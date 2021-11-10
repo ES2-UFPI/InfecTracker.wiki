@@ -930,7 +930,7 @@ Ações:
             </td>
             <td width="16" valign="top">
                 <p>
-                    #14
+                   <a href = " https://github.com/ES2-UFPI/InfecTracker/issues/14"> #14</a>
                 </p>
             </td>
             <td width="94" valign="top">
@@ -962,7 +962,7 @@ Ações:
             </td>
             <td width="16" valign="top">
                 <p>
-                    #18
+                   <a href = " https://github.com/ES2-UFPI/InfecTracker/issues/18"> #18</a>
                 </p>
             </td>
             <td width="94" valign="top">
@@ -996,7 +996,7 @@ Ações:
             </td>
             <td width="16" valign="top">
                 <p>
-                    #23
+                   <a href = " https://github.com/ES2-UFPI/InfecTracker/issues/23"> #23 </a>
                 </p>
             </td>
             <td width="94" valign="top">
@@ -1029,7 +1029,7 @@ Ações:
             </td>
             <td width="16" valign="top">
                 <p>
-                    #15
+                   <a href = " https://github.com/ES2-UFPI/InfecTracker/issues/15"> #15 </a>
                 </p>
             </td>
             <td width="94" valign="top">
@@ -1051,7 +1051,7 @@ Ações:
         <tr>
             <td width="170" valign="top">
                 <p>
-                    PB12 -Implementar algoritmo de proximidade
+                    PB12 - Implementar algoritmo de proximidade
                 </p>
             </td>
             <td width="177" valign="top">
@@ -1062,7 +1062,7 @@ Ações:
             </td>
             <td width="16" valign="top">
                 <p>
-                    #22
+                   <a href = " https://github.com/ES2-UFPI/InfecTracker/issues/22"> #22 </a>
                 </p>
             </td>
             <td width="94" valign="top">
