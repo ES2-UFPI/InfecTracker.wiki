@@ -1001,7 +1001,7 @@ Ações:
             </td>
             <td width="16" valign="top">
                 <p>
-                   #
+                  <a href = " https://github.com/ES2-UFPI/InfecTracker/issues/26"> #26</a>
                 </p>
             </td>
             <td width="94" valign="top">
