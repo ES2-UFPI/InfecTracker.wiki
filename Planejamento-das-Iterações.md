@@ -66,6 +66,14 @@
 <td>Alison Luiz</td>
 
 </tr>
+
+<tr>
+<td>24/11/2021</td>
+<td>0.8</td>
+<td>Adição do Sprint Review</td>
+<td>Alison Luiz</td>
+
+</tr>
 </table>
 
 ### 1ª Iteração
