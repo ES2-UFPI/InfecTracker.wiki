@@ -984,7 +984,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
@@ -1083,7 +1083,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
@@ -1116,7 +1116,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
