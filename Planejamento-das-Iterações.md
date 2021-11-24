@@ -1016,7 +1016,7 @@ Ações:
             </td>
             <td width="94" valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
@@ -1122,3 +1122,64 @@ Ações:
         </tr>
     </tbody>
 </table>
+
+### Avaliação de Desempenho
+***
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Membro</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Desempenho</strong>
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p align="center">
+                    <strong>Avaliação</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/louzeiroalison">Alison Luiz</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Executou com êxito algumas de suas atividades.
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+### Sprint Review
+***
+
+Planejado:
+
+* Criar tela onde o usuário possa alertar sua infecção.
+* Gravar as notificações no banco de dados.
+* Notificar o usuário sobre o possível contato com outra pessoa que informou uma determinada infecção.
+* Criar tela onde o usuário possa visualizar as localidades em comum visitadas por ele e por pessoas que notificaram uma determinada infecção nos últimos 7 dias.
+* Coletar as informações necessárias para produzir o relatório.
+* Implementar algoritmo para determinar a proximidade da localização entre duas notificações.
+
+
+Implementado:
+
+* Gravar as notificações no banco de dados.
+* O backend de: notificar o usuário sobre o possível contato com outra pessoa que informou uma determinada infecção.
+* Coletar as informações necessárias para produzir o relatório.
+* Implementar algoritmo para determinar a proximidade da localização entre duas notificações.
